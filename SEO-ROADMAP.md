@@ -424,3 +424,28 @@ Search Console (30 days): only ~110 of 474 sitemap URLs had impressions; most sm
 - Offenburg (pos. 7.6 for "abschleppdienst"): new section "Abschleppdienst in der Nähe: ganze Ortenau" (surrounding municipalities, Achern/A5 links) + cost FAQ.
 - FAQ JSON-LD rebuilt with scripts/faq-schema.pl. Edited in the HTML directly; _build is still out of sync (see cycle 44). Audit output unchanged.
 - Re-check from ~2026-11-20.
+
+## Not logged before (from git history, 2026-11-01 to 2026-11-09)
+- Contact is now **WhatsApp only** (+32 3 375 67 37, number not shown in text). The German mobile number was removed. A sticky mobile bar has a hidden "Anrufen" button with `tel:TODO_DE_PHONE`; it stays hidden until the owner supplies a German number. `scripts/audit.pl` therefore reports "placeholder text" and "TODO_DE_PHONE" on ~120 pages. That is expected, not a bug.
+- 20 town pages added (Bergisch Gladbach, Kerpen, Troisdorf, Hürth, Frechen, Pulheim, Brühl, Wesseling, Langenfeld, Monheim, Neuss, Düren, Bonn-Beuel, Köln-Deutz, Kehl, Ettlingen, Bruchsal, Rastatt, Bühl, Lahr), then trimmed of shared template text. Sitemap 121 URLs.
+- Restyle (black/green), WebP hero images, schema cleanup (no Berlin address in schema).
+- `scripts/audit.pl` also flags all `/en/` and `/bundeslaender/` redirect stubs (no H1, not reachable). Expected. For a real check, audit only the sitemap URLs (title, description, H1, canonical, JSON-LD, internal links).
+- `_build/build.pl` is still out of sync with the live HTML. **Edit the HTML directly; do not run the build.**
+
+## 2026-12-06 – nightly run: Search Console-led page strengthening
+Search Console (sc-domain, 2026-11-05 to 2026-12-04): 109 pages with impressions. Top pages: Automatik abschleppen 739 impr. / pos. 9.5, Abschleppkosten 397 / 44, Transporter 336 / 6.8, Kupplung defekt 327 / 43, Automatik-Notentriegelung 231 / 6, Tiefgarage 221 / 14, Abschleppen Köln Kosten 171 / 8, Porz 166 / 23.
+Done:
+- **/ratgeber/kupplung-defekt/** (327 impr., pos. 43; queries "kupplungsprobleme", "kupplung kaputt weiterfahren", "kupplungsgeberzylinder defekt weiterfahren/symptome", "ist meine kupplung oder mein getriebe defekt"): new title/description/H1, a "Kann ich weiterfahren?" table, a section on Geberzylinder/Nehmerzylinder/Zentralausrücker with symptoms for each, and "Kupplung oder Getriebe defekt?". A duplicate FAQ ("bis zur Werkstatt fahren" was in twice) was replaced by three new questions. FAQ JSON-LD rebuilt (7 questions). General car knowledge, written as hints, not as a diagnosis. No repair costs.
+- **/ratgeber/e-auto-abschleppen/** ("e-fahrzeug-bergung" 92 impr. at pos. 70): new title, new sections "E-Fahrzeug-Bergung nach einem Unfall" (112 first, orange HV cables, Rettungskarte behind the sun visor as the ADAC recommends, damaged batteries can heat up hours later so the car is parked outdoors and away from buildings) and "E-Auto in der Tiefgarage oder an der Ladesäule". Not claimed: special containers, quarantine areas or HV-trained staff at partners. The page says the fire brigade, manufacturer or assessor decides that. 2 new FAQs.
+- **/koeln/a3/** was a 155-word stub (shortened 2026-09-30) and the thinnest page in the sitemap. Body rebuilt to ~810 words in WhatsApp-only wording, with the facts researched in cycle 5: exit table, Raststätte Königsforst / Parkplatz Sülztal, joint A3/A4 section, 171,000 vehicles a day (2015), 8 lanes Leverkusen–Mülheim since June 2017. Also: tips for breaking down on an 8-lane road, links to A1/A4/A59/ring/`/autobahnen/a3/`, Mülheim/Kalk/Porz/Leverkusen, 5 FAQs. Title, Service/Organization schema and the existing "ab 125 €" offer left as they were. HowTo step 5 changed from "Anrufen" to "WhatsApp schreiben"; FAQ in the @graph updated.
+- **/ratgeber/tiefgarage-parkhaus-liegengeblieben/** ("auto aus tiefgarage abschleppen" pos. 25): title/H1 lead with that query; new sections "Wie ein Auto aus der Tiefgarage kommt" (fix on the spot / Rangierroller to a loading point / load inside only if height and ramps allow) and "Was Sie mit dem Garagenbetreiber klären sollten"; 2 FAQs.
+- /koeln/muelheim/: link to /staedte/leverkusen/ added (FAQ mentions Leverkusen).
+- Meta descriptions shortened to ≤155 characters: starthilfe-diesel, automatik-notentriegelung (also dropped the unproven "aus der Praxis unserer Abschleppfahrer"), tesla-abschleppmodus, welches-auto-kaufen, koeln/deutz, karlsruhe/kehl. A565 title shortened to 60 characters.
+- Sitemap lastmod updated for the 12 changed pages.
+Checks: all 121 sitemap URLs have 1 H1, a canonical equal to the URL, valid JSON-LD, title ≤ 65 and description ≤ 160 characters (except impressum/datenschutz, which are off-limits), 0 broken internal links. Mobile 375 px: no horizontal overflow and no JS errors on the 4 rewritten pages.
+Next (by value):
+1. Re-check Kupplung, E-Auto, Tiefgarage and /koeln/a3/ positions from ~2027-01-05.
+2. /ratgeber/abschleppdienst-kosten/ (397 impr., pos. 44): competitive; consider a clearer table of what affects the price, without new numbers.
+3. Shortest town pages (Langenfeld, Bruchsal, Rastatt, Bühl ~440–450 words): add real local road facts where sources exist.
+4. /ratgeber/warnleuchten-auto/ has impressions for "auto sofort anhalten zeichen motorschaden symptome": possible section on Motorschaden symptoms.
+Owner: B-list unchanged. Also needed: a German phone number (or confirmation that the hidden "Anrufen" button should be removed).
