@@ -449,3 +449,19 @@ Next (by value):
 3. Shortest town pages (Langenfeld, Bruchsal, Rastatt, Bühl ~440–450 words): add real local road facts where sources exist.
 4. /ratgeber/warnleuchten-auto/ has impressions for "auto sofort anhalten zeichen motorschaden symptome": possible section on Motorschaden symptoms.
 Owner: B-list unchanged. Also needed: a German phone number (or confirmation that the hidden "Anrufen" button should be removed).
+
+## 2026-12-07 – nightly run: Warnsignale, Abschleppkosten, Rastatt fix
+Built on branch `claude/seo-nightly-2026-12-06` (last night's work, not yet merged into `main`). Search Console (sc-domain, 2026-11-06 to 2026-12-05) for the pages touched.
+Done:
+- **/ratgeber/warnleuchten-auto/**: about 100 impressions for long queries such as "warnsignale auto geräusche gerüche … sofort in die werkstatt" (pos. 25–50) and "wann warnblinklicht einschalten" (pos. 6–22). The page had no section on either. New: "Warnsignale ohne Leuchte" with tables for smells (Kraftstoff, Kabel, Kühlmittel, Öl, Gummi/Belag, Schwefel) and noises (Motorklopfen, Reifen, Bremse, Radlager, Antriebswelle, Keilriemen, Auspuff), a list for smoke and steam (motor-room fire → 112, white/blue/black exhaust smoke), and "Wann Sie das Warnblinklicht einschalten" (§ 15, § 15a, § 16 StVO). Title/H1/og/description now say "Warnleuchten & Warnsignale". 3 new FAQs (5 in total), FAQ JSON-LD rebuilt. General car knowledge written as hints, not as a diagnosis.
+- **/ratgeber/abschleppdienst-kosten/** (pos. 45–70 for "abschleppdienst kosten", "abschleppen kosten", "abschleppkosten pro km/tabelle/lkw", "abgeschleppt kosten"): new table "Kostenfaktoren auf einen Blick" (cheaper vs. more expensive, no numbers), section "Pauschale oder Preis pro Kilometer?", section "Lkw und Fahrzeuge über 3,5 Tonnen" (we only do Pkw, Transporter up to 3,5 t and motorcycles), section "Abgeschleppt wegen Falschparkens" (a different case: the authority or landowner orders it, the keeper pays, no insurance cover, we do not do this). 2 new FAQs (7). No new prices; the existing market ranges and "oft ab 125 €" are unchanged. Description rewritten (152 characters).
+- **/karlsruhe/rastatt/**: the page said the B462 starts at the southern A5 exit, but the A5 page (researched from Wikipedia in cycle 15) lists B462 at Rastatt-Nord (49) and B3 at Rastatt-Süd (50). Rastatt text and FAQ (+ JSON-LD) now match the A5 page. Wikipedia was not reachable from this run (network policy and scraper both blocked), so **re-verify both pages** when a session can open Wikipedia.
+- /ratgeber/kupplung-defekt/: in-body link to the new Warnsignale section.
+- Sitemap lastmod 2026-12-07 for the 4 changed pages.
+Checks: all 121 sitemap URLs have 1 H1, canonical = URL, valid JSON-LD, title ≤ 65 and description ≤ 160 characters, no duplicate titles; 0 broken internal links/assets (root-absolute links resolved against the repo root); no horizontal overflow at 375 px and no JS errors on the 3 rewritten pages.
+Not done: the shortest town pages (Langenfeld, Bruchsal, Bühl, Ettlingen ~415–430 words). Adding road facts needs sources, and Wikipedia was blocked this run. Do not add facts from memory.
+Next (by value):
+1. Merge `claude/seo-nightly-2026-12-06` (now incl. this run) into `main`. The owner has to do this; nightly runs cannot push to `main`.
+2. Re-check positions from ~2027-01-05: Warnleuchten (Warnsignale queries), Kosten, Kupplung, E-Auto, Tiefgarage, /koeln/a3/.
+3. Town pages above, once a source for exits/roads can be opened.
+4. /ratgeber/abschleppen-koeln-kosten/ (171 impr., pos. 8): check the snippet for CTR (0 clicks so far?) and whether the title answers "abschleppen köln kosten".
