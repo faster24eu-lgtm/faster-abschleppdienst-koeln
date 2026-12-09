@@ -465,3 +465,21 @@ Next (by value):
 2. Re-check positions from ~2027-01-05: Warnleuchten (Warnsignale queries), Kosten, Kupplung, E-Auto, Tiefgarage, /koeln/a3/.
 3. Town pages above, once a source for exits/roads can be opened.
 4. /ratgeber/abschleppen-koeln-kosten/ (171 impr., pos. 8): check the snippet for CTR (0 clicks so far?) and whether the title answers "abschleppen köln kosten".
+
+## 2026-12-09 – nightly run: Motor überhitzt, A8, cost snippets
+Built on branch `claude/seo-nightly-2026-12-06` (still not merged into `main`). This session had no GitHub repo attached; the repo was cloned read-only over HTTPS and the commit was pushed through the owner's Composio GitHub connection. Search Console (sc-domain, 2026-11-08 to 2026-12-07).
+Done:
+- **/ratgeber/motor-ueberhitzt/** (~350 impressions over many queries at pos. 60–85: "motor überhitzt was tun", "… symptome", "kühlmitteltemperatur zu hoch", "motor wird heiß trotz kühlwasser", "zu hohe kühlmitteltemperatur ursache"; page had 628 words). New title/description/H1, symptom table (incl. red vs. blue thermometer), "Kühlmitteltemperatur zu hoch: Was ist normal?" (about 90 °C, read the manual), cause table (Leck, Thermostat, Wasserpumpe, Lüfter, Kühler, Luft im System, Zylinderkopfdichtung, Riemen), "Motor wird heiß trotz Kühlwasser", "Überhitzung im Stau oder auf der Autobahn", decision table "Weiterfahren oder abschleppen". 4 new FAQs (7), FAQ JSON-LD rebuilt. General car knowledge, written as hints, no repair costs.
+- **/autobahnen/a8/** (pos. 10.4 for "pannenhilfe a8", 65 impr., 0 clicks; plus "wohnmobil abschleppen a8", "lkw pannenhilfe a8"): title "Pannenhilfe A8: Panne von Karlsruhe bis München, 24/7" and a new description; new section "Wohnmobil, Gespann oder Lkw auf der A8" (climbs at Dreieck Karlsruhe 7,5 %, Albaufstieg, Irschenberg from the existing text; we help up to 3,5 t, heavier vehicles are said openly); 1 FAQ. "Weitere Einsatzgebiete" pointed at /staedte/ with the label "Saarland" – replaced by Karlsruhe, A5 and Ettlingen.
+- **/ratgeber/abschleppen-koeln-kosten/** (pos. 7–10 for "abschleppkosten köln", "auto abgeschleppt köln kosten"): the FAQ said "Nennen Sie hier keine Preise? – Nein." while title and description say "oft ab 125 €". Replaced by "Was kostet Abschleppen in Köln?" (oft ab 125 €, Endpreis vorab) and "Warum kein fester Preis?". New section + FAQ "Auto in Köln abgeschleppt wegen Falschparkens?" (who orders it, who pays, ask Polizei/Ordnungsamt; we do not do this). No Köln-specific fees or Verwahrstelle addresses quoted (not verifiable this run).
+- **/karlsruhe/stadt/** (pos. 6.7 for "abschleppdienst karlsruhe kosten"): FAQ "Was kostet ein Abschleppdienst in Karlsruhe?" from the page's existing cost section (kostenfinder figures, oft ab 125 €).
+- Internal links: Wohnmobil guide → A8 and Motor überhitzt; Karlsruhe exit table (Dreieck Karlsruhe) → A8.
+- Sitemap lastmod 2026-12-09 for the 5 changed pages.
+Checks: all 121 sitemap URLs have 1 H1, canonical = URL, valid JSON-LD, title ≤ 65 and description ≤ 160 characters, no duplicate titles, 0 broken internal links; 375 px: no horizontal overflow, no JS errors on the 4 edited pages.
+Owner: the Wohnmobil guide says "Für schwerere Wohnmobile suchen wir einen Partner mit Lkw-Abschleppwagen", the Kosten guide and the A8 page say heavier vehicles are not our job. Please say which is true; the A8 text follows the cautious version.
+Not possible this run: Wikipedia and the Composio web fetch were blocked (fetch wallet empty), so the town pages (Langenfeld, Bruchsal, Bühl, Ettlingen) and the Rastatt/A5 re-verification still wait for a source.
+Next (by value):
+1. Merge `claude/seo-nightly-2026-12-06` into `main` (owner).
+2. /ratgeber/starthilfe-batterie/ ("auto überbrücken", "reihenfolge" at 70–85): already 1,382 words; check whether title/H1 match better, otherwise leave.
+3. /koeln/muelheim/ (pos. 10.6 for "abschleppdienst köln mülheim", 2 clicks) and /koeln/porz/ (pos. 7.7–8.3): check snippets and local sections.
+4. Re-check from ~2027-01-05: Motor überhitzt, A8, Köln/Karlsruhe cost queries plus the pages from 12-06/12-07.
