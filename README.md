@@ -13,7 +13,7 @@ Faster hat seinen Sitz in Antwerpen (Belgien). Die Seite nennt deshalb bewusst *
 ## Vor der Veröffentlichung klären (Pflicht)
 
 1. **Einsatz in Köln:** Erledigt. Die Einsätze übernehmen Partner vor Ort, Faster koordiniert (steht so in der FAQ). Bitte nur veröffentlichen, wenn die Partner das mittragen.
-2. **Telefonnummer:** Es steht die deutsche Mobilnummer +49 176 41956993 (vom Inhaber genannt). Bitte bestätigen, dass sie auch bei WhatsApp aktiv ist.
+2. **Telefonnummer:** +49 176 39188235 (`tel:+4917639188235`), nur für Anrufe. Die Seite hat kein WhatsApp mehr: alle Knöpfe sind Anruf-Knöpfe, die Google-Ads-Conversion zählt Klicks auf `tel:`-Links.
 3. **Impressum** (§ 5 DDG): Für eine öffentliche deutsche Geschäftsseite ist es Pflicht (Name, Rechtsform, Anschrift, Kontakt, Unternehmens- und USt-Nummer). Ohne diese Angaben drohen Abmahnungen. Im Vorschau-Modus ist das unkritisch, vor dem echten Start nicht.
 4. **Datenschutzerklärung** prüfen lassen und Hosting-Anbieter eintragen.
 5. **Texte gegenlesen** (idealerweise Muttersprachler). Alles ist neu formulierter Entwurf.

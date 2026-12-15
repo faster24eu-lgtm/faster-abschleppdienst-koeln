@@ -21,7 +21,7 @@ Adding a city: append the page to a new `geo_NNN.txt` (start with `=== stadt-<sl
 URLs: city `/staedte/<slug>/`, Autobahn `/autobahnen/<a-nummer>/`, Bundesland `/bundeslaender/<slug>/`, guides `/ratgeber/<slug>/`. Slug rules: lowercase, ä→ae, ö→oe, ü→ue, ß→ss, hyphens. All internal links are relative (`slug.html` in the sources is rewritten to relative folder URLs by the builder).
 
 ## Page structure (city page)
-1. `page-head`: eyebrow, H1 "Abschleppdienst <Stadt>", lead (2 sentences), WhatsApp + phone button.
+1. `page-head`: eyebrow, H1 "Abschleppdienst <Stadt>", lead (2 sentences), call button (tel:+4917639188235).
 2. Copy sections (H2 each): city facts (Stadtbezirke/Stadtteile, Einwohnerzahl only if sourced), the roads that matter (Autobahn with Kreuze/Dreiecke, Schnellstraßen, Bundesstraßen, bridges, tunnels, ring roads), a local feature that affects the location description (rivers, Altstadt, ports, hills), "Was wir in <Stadt> tun" (rotating variants, generated), "So nennen Sie Ihren Standort" (bullet list).
 3. Generated blocks (builder): services block (6 variants, links to /ratgeber/ articles), "In der Nähe von <Stadt>" (neighbour cities, Bundesland hub, Autobahn pages).
 4. FAQ (`<details>` → FAQPage JSON-LD): 4 city-specific questions plus generated "Was kostet Abschleppen in <Stadt>?" and "Helfen Sie auch in <Nachbarort>?".
@@ -45,4 +45,4 @@ German, "Sie", calm and practical, short sentences. Say what the reader should d
 Warnblinker an, Warnweste anziehen, alle Insassen aussteigen und hinter die Leitplanke gehen, Warndreieck aufstellen (nur wenn es gefahrlos geht), Notrufsäule oder Notruf 112 bei Gefahr, dann uns anrufen und Autobahn, Fahrtrichtung, Kilometer oder Ausfahrt nennen. Long version: `/ratgeber/panne-autobahn/`.
 
 ## Phone / contact
-+49 176 41956993 (`tel:+4917641956993`, `wa.me/4917641956993`), faster@takeldienstfaster.be. The WhatsApp pre-fill text is generic (no city).
+Telefon, nur Anrufe: +49 176 39188235 (`tel:+4917639188235`). E-Mail: faster24eu@gmail.com. No WhatsApp anywhere on the site: every button is a call button, and the Google Ads conversion fires on `tel:` clicks. Never add a `wa.me` link.
