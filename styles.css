@@ -177,13 +177,13 @@ details div{padding:0 22px 20px;color:var(--muted)}
 .sticky-call:before{content:"\25CF\00a0 Jetzt online";display:block;width:max-content;margin:0 0 6px auto;padding:6px 12px;background:var(--black);color:var(--green);font:italic 800 15px/1 var(--head);text-transform:uppercase;letter-spacing:.1em;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
 .sticky-call .btn{display:flex;min-height:64px;padding:14px 36px 14px 28px;font-size:0}
 .sticky-call .btn:before{width:28px;height:28px}
-.sticky-call .btn:after{content:"Jetzt anrufen \00b7\00a024/7";font-size:25px}
+.sticky-call .btn:after{content:"Jetzt anrufen \00b7\0000a024/7";font-size:25px}
 .sticky-call .btn-y{display:none}
 @media(max-width:700px){
   .sticky-call{left:0;right:0;bottom:0;padding:8px 12px calc(10px + env(safe-area-inset-bottom));background:var(--black);border-top:3px solid var(--green);filter:none;animation:none}
   .sticky-call:before{content:"\25CF\00a0 Jetzt erreichbar \00b7\0000a0+49 176 39188235";margin:0 auto 7px;padding:0;background:none;font-size:14px;letter-spacing:.04em;max-width:100%;animation:blink 1.6s ease-in-out infinite}
   .sticky-call .btn{width:100%;min-height:54px;padding:10px 20px}
-  .sticky-call .btn:after{content:"Jetzt anrufen \00b7\00a024/7";font-size:23px}
+  .sticky-call .btn:after{content:"Jetzt anrufen \00b7\0000a024/7";font-size:23px}
   body{padding-bottom:104px}
 }
 @media(max-width:520px){
