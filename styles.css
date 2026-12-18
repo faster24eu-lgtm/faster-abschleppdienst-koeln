@@ -18,7 +18,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .wrap{width:min(calc(100% - 32px),1200px);margin:0 auto}.narrow{max-width:860px}
 
 /* type */
-h1,h2,h3{font-family:var(--head);font-style:italic;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:.005em;margin:0 0 .45em}
+h1,h2,h3{font-family:var(--head);font-style:italic;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:.005em;margin:0 0 .45em;overflow-wrap:break-word;hyphens:auto}
 h1{font-size:clamp(42px,7vw,82px)}
 h2{font-size:clamp(32px,4.4vw,50px)}
 h3{font-size:24px;font-weight:700;line-height:1;margin:0 0 10px}

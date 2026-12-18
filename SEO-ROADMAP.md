@@ -8,6 +8,7 @@ Persistent working memory for the SEO project. Update after every work cycle. Ne
 - Köln jobs are done by partners; Faster sits in Antwerpen (Belgium). This is disclosed on the site and must stay so.
 - Formal "Sie". No thin city pages; every location page needs its own roads, situations and facts.
 - Whole site is in **preview mode**: `noindex, nofollow` on every page and `robots.txt` = `Disallow: /`.
+- **Status 2026-12-18 (supersedes the preview line above and the B5/B2 rows):** the site is live on `abschleppdienst-faster.de`, `robots.txt` allows crawling, pages are indexed (Search Console property `sc-domain:abschleppdienst-faster.de`). Contact is **calls only** on +49 176 39188235 since 2026-12-15 (no WhatsApp; `scripts/audit.pl` enforces this). Home and several Köln pages carry "oft ab 125 €" (owner-approved 2026-10-29), so the "no prices for Köln" rule above no longer matches the live site; do not add new prices beyond what is already there.
 
 ## 1. Blockers that need the owner (do not work around)
 | # | Item | Why it matters |
@@ -424,3 +425,19 @@ Search Console (30 days): only ~110 of 474 sitemap URLs had impressions; most sm
 - Offenburg (pos. 7.6 for "abschleppdienst"): new section "Abschleppdienst in der Nähe: ganze Ortenau" (surrounding municipalities, Achern/A5 links) + cost FAQ.
 - FAQ JSON-LD rebuilt with scripts/faq-schema.pl. Edited in the HTML directly; _build is still out of sync (see cycle 44). Audit output unchanged.
 - Re-check from ~2026-11-20.
+
+## 2026-12-18 – Nightly run: Search Console gaps, mobile overflow, audit script
+Search Console 2026-11-15 to 2026-12-16: 105 pages with impressions, 8,514 impressions, 32 clicks. Biggest unused demand: Starthilfe (585 impr., pos. 63), Kupplung defekt (450, pos. 41), Wohnmobil (457, pos. 46), Motor überhitzt (428, pos. 73), /autobahnen/a8/ ("pannenhilfe a8" pos. 9.8, 70 impr., 0 clicks).
+- **Motor überhitzt** (`/ratgeber/motor-ueberhitzt/`): title "Motor überhitzt – was tun? Symptome, Ursachen, Hilfe", new description; new sections "Wie hoch darf die Kühlmitteltemperatur sein?" (≈90 °C as general value, defers to the owner's manual), cause table by situation (Stau / Autobahn / Thermostat / Leck / Luft im System) and "Motor wird heiß trotz Kühlwasser"; 3 new FAQs. Targets queries: motor überhitzt symptome, kühlmitteltemperatur zu hoch, motor wird heiß trotz kühlwasser.
+- **Kupplung defekt**: title "Kupplung defekt: Symptome, Geberzylinder, weiterfahren?", new description; sections "Kupplungsgeberzylinder defekt: Symptome", "Geberzylinder defekt: Kann ich weiterfahren?" (no; shared reservoir with the brake on many cars), "Kupplung oder Getriebe defekt?" table. Duplicate FAQ ("Kann ich noch bis zur Werkstatt fahren?") replaced by two new ones. Inbound: "Weiterlesen" card added on Warnleuchten, Motor geht aus, Transporter abschleppen, Handbremse (3 → 7 linking guides).
+- **A8**: title "Pannenhilfe A8: Panne zwischen Karlsruhe, Stuttgart, München", new description, section "Mit Wohnmobil oder Gespann auf der A8" (Steigungen, 3,5-t-Grenze, no Lkw claim), FAQ "Helfen Sie auch Lkw auf der A8?" (honest: our work is up to 3.5 t). Wohnmobil guide links to it ("wohnmobil abschleppen a8" had 77 impressions there).
+- **WhatsApp leftovers** after the calls-only switch: "Wann Sie uns schreiben sollten" (5 Starthilfe/Motor guides), /koeln/, /koeln/stadtteile/, Kerpen, Welches Auto kaufen → "anrufen".
+- **Meta descriptions**: 16 pages over 155 characters shortened (meta + og:description).
+- **Mobile overflow (375 px)**: long compound words in the uppercase H2s (e.g. "Kühlmitteltemperatur", "Lämmerbuckeltunnel") pushed pages wider than the screen; `h1,h2,h3` now have `overflow-wrap:break-word;hyphens:auto`. Six guides had tables without the scrolling `.tblwrap` wrapper (Panne Autobahn, Starthilfe, Starthilfe Diesel, Transporter, Notentriegelung, Welches Auto kaufen) – wrapped. All 123 German pages now fit 375 px.
+- **`scripts/audit.pl`** brought up to date: tel: links must be +4917639188235, any wa.me link is an error, canonical must be self-referencing, redirect stubs (meta refresh) are skipped. Result: 0 errors except the 3 known owner TODO comments (Köln Umland B7, Porz and Kalk landmarks).
+- Sitemap: 121 URLs, matches the real pages (no stubs, nothing missing); lastmod updated for the four content pages. `sitemap-new.xml` (3 URLs, old lastmods) is still referenced in robots.txt; harmless, could be dropped.
+- Re-check from ~2027-01-15: positions for motor überhitzt / kupplung / geberzylinder queries, CTR of /autobahnen/a8/.
+
+- **E-Auto abschleppen**: title "E-Auto abschleppen und E-Fahrzeug-Bergung: das gilt", new description, section "E-Fahrzeug-Bergung: worauf es ankommt" (delayed battery fire risk, orange HV cables, Rettungskarte, park outdoors with distance, verladen) + FAQ, for "e-fahrzeug-bergung" (95 impr., pos. 63). No claim that partners are HV-qualified.
+
+Next candidates: Abschleppdienst Kosten (405 impr., pos. 45), Notlauf (192, pos. 23), /koeln/ itself still around pos. 50 for "pannendienst köln".
