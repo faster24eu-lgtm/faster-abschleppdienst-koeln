@@ -10,6 +10,34 @@
   gtag('js', new Date());
   gtag('config', 'AW-18517785509');
 </script>
+<script>
+(function(){
+  var OLD_TXT='+49 176 39188235', OLD_TEL='+4917639188235';
+  function swap(fmt, tel){
+    tel=(tel||fmt).replace(/[^\d+]/g,'');
+    document.querySelectorAll('a[href^="tel:"]').forEach(function(a){
+      if(a.getAttribute('href').replace(/[^\d+]/g,'')===OLD_TEL){a.setAttribute('href','tel:'+tel);}
+    });
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n;
+    while((n=w.nextNode())){if(n.nodeValue.indexOf(OLD_TXT)>-1){n.nodeValue=n.nodeValue.split(OLD_TXT).join(fmt);}}
+    var css='';
+    ['.site-header','.sticky-call'].forEach(function(sel){
+      var el=document.querySelector(sel); if(!el)return;
+      var c=getComputedStyle(el,'::before').content;
+      if(c&&c.indexOf(OLD_TXT)>-1){css+=sel+'::before{content:'+c.split(OLD_TXT).join(fmt)+' !important}';}
+    });
+    if(css){var s=document.createElement('style');s.textContent=css;document.head.appendChild(s);}
+  }
+  gtag('config', 'AW-18517785509/FgL9CJ2g8KQdEKX3-_1E', {
+    'phone_conversion_number': '+49 176 39188235',
+    'phone_conversion_callback': function(formatted, mobile){
+      if(!formatted)return;
+      if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){swap(formatted,mobile);});}
+      else{swap(formatted,mobile);}
+    }
+  });
+})();
+</script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;if(/^tel:/i.test(a.getAttribute('href'))){gtag('event','phone_click',{'event_category':'contact'});gtag('event','conversion',{'send_to':'AW-18517785509/uFguCITBmrAdEKX3-_1E','value':1.0,'currency':'USD','transport_type':'beacon'});}});</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Auto verschrotten lassen | Kostenlose Abholung | Faster</title>

@@ -251,6 +251,34 @@ gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_pe
 gtag('js', new Date());
 gtag('config', 'AW-18517785509');
 </script>
+<script>
+(function(){
+  var OLD_TXT='+49 176 39188235', OLD_TEL='+4917639188235';
+  function swap(fmt, tel){
+    tel=(tel||fmt).replace(/[^\d+]/g,'');
+    document.querySelectorAll('a[href^="tel:"]').forEach(function(a){
+      if(a.getAttribute('href').replace(/[^\d+]/g,'')===OLD_TEL){a.setAttribute('href','tel:'+tel);}
+    });
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n;
+    while((n=w.nextNode())){if(n.nodeValue.indexOf(OLD_TXT)>-1){n.nodeValue=n.nodeValue.split(OLD_TXT).join(fmt);}}
+    var css='';
+    ['.site-header','.sticky-call'].forEach(function(sel){
+      var el=document.querySelector(sel); if(!el)return;
+      var c=getComputedStyle(el,'::before').content;
+      if(c&&c.indexOf(OLD_TXT)>-1){css+=sel+'::before{content:'+c.split(OLD_TXT).join(fmt)+' !important}';}
+    });
+    if(css){var s=document.createElement('style');s.textContent=css;document.head.appendChild(s);}
+  }
+  gtag('config', 'AW-18517785509/FgL9CJ2g8KQdEKX3-_1E', {
+    'phone_conversion_number': '+49 176 39188235',
+    'phone_conversion_callback': function(formatted, mobile){
+      if(!formatted)return;
+      if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){swap(formatted,mobile);});}
+      else{swap(formatted,mobile);}
+    }
+  });
+})();
+</script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;if(/^tel:/i.test(a.getAttribute('href'))){gtag('event','phone_click',{'event_category':'contact'});gtag('event','conversion',{'send_to':'AW-18517785509/uFguCITBmrAdEKX3-_1E','value':1.0,'currency':'USD','transport_type':'beacon'});}});</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://abschleppdienst-faster.de/#business","name":"Faster Abschleppdienst","url":"https://abschleppdienst-faster.de/","email":"faster24eu@gmail.com","image":"https://abschleppdienst-faster.de/assets/faster-road-transport.jpg","logo":"https://abschleppdienst-faster.de/assets/faster-logo-de-600.png","priceRange":"ab 125 €","areaServed":[{"@type":"City","name":"Köln"},{"@type":"City","name":"Karlsruhe"},{"@type":"City","name":"Offenburg"},{"@type":"City","name":"Lahr"},{"@type":"City","name":"Kehl"},{"@type":"City","name":"Achern"}],"availableLanguage":["de","nl","fr","en"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie schnell sind Sie da?", "acceptedAnswer": {"@type": "Answer", "text": "Hängt von Standort, Verkehr und ob ein Partner frei ist. Am Telefon eine realistische Spanne, keine Garantiezeit."}}, {"@type": "Question", "name": "Was kostet die Hilfe?", "acceptedAnswer": {"@type": "Answer", "text": "Preis vor der Fahrt. Kurze Einsätze in der Nähe oft bei 125 Euro. Mehr unter Kosten."}}, {"@type": "Question", "name": "Nachts und am Wochenende?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Telefon rund um die Uhr."}}, {"@type": "Question", "name": "Kommt ihr auch in meiner Stadt?", "acceptedAnswer": {"@type": "Answer", "text": "Wir koordinieren Partner in ganz Deutschland. Standort sagen."}}, {"@type": "Question", "name": "Wer fährt zu mir?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Partnerbetrieb vor Ort. Faster koordiniert aus Antwerpen."}}, {"@type": "Question", "name": "Wer zahlt nach einem Unfall?", "acceptedAnswer": {"@type": "Answer", "text": "Oft die Versicherung des Verursachers oder ein Schutzbrief. Übersicht: Abschleppkosten nach Unfall."}}]}</script>
