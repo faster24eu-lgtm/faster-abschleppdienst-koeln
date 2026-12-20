@@ -17,7 +17,7 @@ BASE = """<!-- Google tag (gtag.js) -->
 
 CONV = """<script>
   gtag('config', 'AW-18517785509/FgL9CJ2g8KQdEKX3-_1E', {
-    'phone_conversion_number': '+49 176 41956993'
+    'phone_conversion_number': '+49 176 39188235'
   });
 </script>
 """
@@ -30,9 +30,9 @@ def normalize_visible_phone(html: str) -> str:
     def repl(m):
         return m.group(0)
     # Visible compact international number (not in tel:)
-    html = re.sub(r'(?<!tel:)\+4917641956993', '+49 176 41956993', html)
-    html = re.sub(r'(?<!tel:)\+49\s*176\s*41956993', '+49 176 41956993', html)
-    html = re.sub(r'(?<!\d)0176[\s/]*41956993(?!\d)', '+49 176 41956993', html)
+    html = re.sub(r'(?<!tel:)\+4917639188235', '+49 176 39188235', html)
+    html = re.sub(r'(?<!tel:)\+49\s*176\s*39188235', '+49 176 39188235', html)
+    html = re.sub(r'(?<!\d)0176[\s/]*39188235(?!\d)', '+49 176 39188235', html)
     return html
 
 

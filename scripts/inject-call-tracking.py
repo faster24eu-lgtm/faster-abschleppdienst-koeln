@@ -3,10 +3,10 @@
 import os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEW = """gtag('config', 'AW-18517785509/FgL9CJ2g8KQdEKX3-_1E', {
-  'phone_conversion_number': '+49 176 41956993'
+  'phone_conversion_number': '+49 176 39188235'
 });"""
 OLD = """gtag('config', 'AW-18517785509/6YcCCJqizocdEKWDyuso', {
-  'phone_conversion_number': '+49 176 41956993'
+  'phone_conversion_number': '+49 176 39188235'
 });"""
 n = 0
 for dp, _, files in os.walk(ROOT):
