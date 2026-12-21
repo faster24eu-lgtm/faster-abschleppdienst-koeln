@@ -466,3 +466,17 @@ Search Console 2026-11-20 to 2026-12-18 (page × query, 811 rows). Edited in the
 - Repo note: this run's session had no git push access to the repo (proxy: repo not in the session's sources); the commit was pushed through the owner's GitHub connector instead. Adding the repo to the scheduled task's sources would let future runs use plain `git push`.
 
 Next candidates: Kupplung cluster still pos. 37–87 ("kupplungsprobleme" 47 impr. pos. 52, "kupplungsschaden" 77); Motor überhitzt edits from 2026-12-18 need time before judging; "lkw pannenhilfe a8" stays out of scope (≤ 3.5 t).
+
+## 2026-12-21 – Nightly run: stranded branch work ported, rope towing, tunnel, Motor geht aus, Auto springt nicht an
+Search Console 2026-11-21 to 2026-12-19: 100 pages with impressions, 7,836 impressions, 32 clicks. Edited in the HTML (build still out of sync, see cycle 44); FAQ JSON-LD rebuilt; sitemap lastmod 2026-12-21 for the 13 touched pages.
+- **Unmerged branch found:** `claude/seo-nightly-2026-12-06` (5 nights, 6–14 Dec) never reached main. Its still useful parts were ported by hand and rewritten for calls only. Not ported, because main has newer versions: Starthilfe, Kupplung, Motor überhitzt, E-Auto, Tiefgarage, Notlauf, Ausgesperrt, A8, general Kosten guide. The branch can be deleted by the owner; do not merge it (old number, WhatsApp).
+- **Ported:** Warnleuchten (Geräusche/Gerüche/Rauch tables, Warnblinklicht §§ 15, 15a, 16 StVO, new title/H1), Handbremse (elektrische Parkbremse, Hebel klemmt, festgerostet, blockiertes Rad, new title), Kehl (Panne an der Grenze, Umweltzone, 2 FAQs), Köln A3 (was ~150 words, now a full page with 5 FAQs), Köln-Mülheim (Preis und Ablauf without a number, Nachbarbezirke, 2 FAQs), Köln Kosten (Falschparken section and FAQ).
+- **Errors fixed:** Rastatt said the B462 leaves from the southern A5 exit; it is Rastatt-Nord (49), as on the A5 page. Köln Kosten said "oft bei 125 €" and directly below "wir nennen bewusst keine Preise"; contradiction and matching FAQ removed. Kehl no longer promises a partner on the French side (contradicted the Kehl–Straßburg guide).
+- **Abschleppseil:** title "Auto abschleppen mit Seil: Regeln, Tempo, Risiken"; sections "Pkw defekt und nicht mehr fahrbereit" (~30 impr. of that question landed on Nach-Unfall at pos. 49–68, which now links here) and "Motorschaden: Mit dem Abschleppseil ziehen?"; 3 FAQs.
+- **Panne im Tunnel:** Wenden/Rückwärtsfahren/Pannenbucht, Feuer im Tunnel, 3 FAQs, new title. **Motor geht aus:** table by situation, "springt wieder an", 2 FAQs, title now "Auto geht während der Fahrt aus". **Auto springt nicht an:** Klickgeräusch, Batterie voll, startet schlecht, 2 FAQs. **Kupplung:** repair table without prices.
+- Checks: audit 0 new errors (only the 3 known owner TODOs), similarity max 11.9 %, links on touched pages resolve, JSON-LD parses, all touched pages fit 375 px.
+- Owner question (B8): Search Console shows "falschparker notdienst köln" (~20 impr.). Do the partners tow illegally parked cars? No page claims it either way.
+- Repo note: no git push access again in this session; pushed through the owner's GitHub connector. Fix: add the repo to the scheduled task's sources.
+- Re-check from ~2027-01-21.
+
+Next candidates: /koeln/nippes/ and /koeln/lindenthal/ for "pannendienst köln" (check whether /koeln/pannenhilfe/ has taken over first); Panne Autobahn (pos. 46, exam-style questions); Reifenpanne ("notrad montieren", pos. 28).
