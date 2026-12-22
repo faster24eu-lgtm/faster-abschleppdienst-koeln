@@ -480,3 +480,19 @@ Search Console 2026-11-21 to 2026-12-19: 100 pages with impressions, 7,836 impre
 - Re-check from ~2027-01-21.
 
 Next candidates: /koeln/nippes/ and /koeln/lindenthal/ for "pannendienst köln" (check whether /koeln/pannenhilfe/ has taken over first); Panne Autobahn (pos. 46, exam-style questions); Reifenpanne ("notrad montieren", pos. 28).
+
+## 2026-12-22 – Nightly run: Notrad/Reifenpanne, Panne Autobahn, Wildunfall, Lindenthal, new guide "Auto eingefroren"
+Search Console 2026-11-22 to 2026-12-20: 101 pages with impressions, 7,808 impressions, 31 clicks. Edited in the HTML (build still out of sync, see cycle 44: **do not run `_build/build.pl`**); FAQ JSON-LD rebuilt; sitemap lastmod 2026-12-22 for the touched main pages.
+- **Reifenpanne** ("notrad montieren" pos. 28, "sie müssen nach einer reifenpanne das notrad montieren…" 59–64): new title/H1/description; damage table, Notrad rules, Notrad vs. Ersatzrad, stuck wheel bolts, Autobahn section, 4 FAQs.
+- **Panne Autobahn** (23 impr., pos. 46): new title/description; sections on missing hard shoulder, dangerous mistakes (§ 18 StVO), empty tank, Landstraße ("sie haben außerorts eine panne"); 3 FAQs. Corrected: carrying a Warnweste is mandatory (§ 53a StVZO), the page only said "sollte". Removed an unsourced claim about "die meisten schweren Unfälle".
+- **Wildunfall** (31 impr., pos. 13): **error fixed**: the checklist said "bei ja nicht weiterfahren" but contained questions where "ja" meant everything was fine (lights work, bonnet closed). New: animal ran away, swerving, which animals count as Haarwild, 3 FAQs, title/description.
+- **Köln-Lindenthal** (32 impr.; "pannendienst köln" pos. 47): Sülz/Klettenberg, Weiden/Junkersdorf/Lövenich, vor Ort vs. abschleppen table, cost section without a number, 3 FAQs, title in the Mülheim/Ehrenfeld pattern. Removed the claim that the partner knows the Lövenich-Tunnel.
+- **New guide** `/ratgeber/auto-eingefroren/`: doors, lock, windows, wipers, coolant; no Search Console data yet, chosen because no page covered it and it is winter. Battery, diesel and handbrake are only linked, to avoid overlap. Card on /ratgeber/, "Weiterlesen" links from 6 guides, in the sitemap.
+- "pannendienst köln": /koeln/pannenhilfe/ is at pos. 49; Rodenkirchen (42), Ehrenfeld (43), Innenstadt (33) are still ahead. The hub edit is only two days old, so judge from ~2027-01-20. Nippes left unchanged for that reason.
+- **Unreadable call box fixed** (`styles.css`): the yellow "Panne? Wir schicken einen Abschleppwagen" box on 36 pages showed light grey text (#c3c5c0) on yellow, inherited from the black `.callbox` style. Now dark text.
+- Checks: audit 0 new errors (only the 3 known owner TODOs), links resolve, JSON-LD parses, touched pages fit 375 px, one H1 each.
+- **Owner question:** the commit of 2026-12-22 13:08 put WhatsApp links (+49 176 39188235) back into the `_build` templates. The live pages are still calls only, as decided 2026-12-15, and nothing was changed here. Should WhatsApp come back on the live pages?
+- Repo note: no git push access in this session either; pushed through the owner's GitHub connector. Fix: add the repo to the scheduled task's sources.
+- Re-check from ~2027-01-22.
+
+Next candidates: Falsch getankt (pos. 18), Automatik (649 impr., pos. 9.3, "automatik auto abschleppen mit seil" 15), Köln Kosten ("abschleppkosten köln" pos. 9), Rodenkirchen.

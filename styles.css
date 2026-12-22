@@ -123,6 +123,7 @@ details div{padding:0 22px 20px;color:var(--muted)}
 .callout,.callbox{background:var(--black);color:#c3c5c0;padding:28px;margin-top:34px;clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%)}
 .callout h2,.callbox h2,.callout h3,.callbox h3{color:#fff;font-size:clamp(24px,3vw,32px)}
 .callout a:not(.btn),.callbox a:not(.btn){color:#fff}
+.section.callbox>.wrap>div{color:#121212}
 
 /* forms, tables, notes */
 .formbox{border:1px solid var(--line);background:#fff;padding:24px}.formbox label{display:block;font:italic 700 15px var(--head);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
