@@ -4,10 +4,10 @@
 #   2. after the article: a second call box plus an "Abschleppdienst in Ihrer Nähe" block linking the
 #      local service pages (<!-- local-links:start --> ... <!-- local-links:end -->)
 # Rerunnable: both blocks are removed and rebuilt on every run. Phone/WhatsApp buttons use the same
-# markup as the rest of the site (WhatsApp only, +32 3 375 67 37).
+# markup as the rest of the site (WhatsApp only, +49 176 39188235).
 use strict; use warnings;
 my $R = shift // '.';
-my $WA = 'https://wa.me/3233756737?text=Hallo%20Faster%2C%20ich%20brauche%20Hilfe%20mit%20meinem%20Fahrzeug.';
+my $WA = 'https://wa.me/4917639188235?text=Hallo%20Faster%2C%20ich%20brauche%20Hilfe%20mit%20meinem%20Fahrzeug.';
 
 # Headline + one line per guide; anything not listed gets the default.
 my %TOP_DE = (

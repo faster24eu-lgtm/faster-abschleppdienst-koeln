@@ -1,7 +1,7 @@
 use strict; use warnings; use FindBin qw($Bin);
 binmode(STDOUT,':raw');
 my $OUT = "$Bin/..";
-my $WA  = 'https://wa.me/3233756737?text=Hallo%20Faster%2C%20ich%20brauche%20Hilfe%20mit%20meinem%20Fahrzeug.';
+my $WA  = 'https://wa.me/4917639188235?text=Hallo%20Faster%2C%20ich%20brauche%20Hilfe%20mit%20meinem%20Fahrzeug.';
 
 my $header = <<'EOT';
 <header class="site-header"><div class="wrap nav">
@@ -13,7 +13,7 @@ EOT
 my $footer = <<'EOT';
 <footer class="site-footer"><div class="wrap foot-grid">
   <div><strong>Faster Abschleppdienst</strong><p>Abschleppdienst und Pannenhilfe in ganz Deutschland, mit Schwerpunkt Köln und Karlsruhe bis Offenburg. Persönlich und rund um die Uhr erreichbar.</p></div>
-  <div><strong>Kontakt</strong><p><a href="https://wa.me/3233756737" target="_blank" rel="noopener">WhatsApp</a><br><a href="mailto:faster24eu@gmail.com">faster24eu@gmail.com</a><br>Adresse: Am Festungsgraben 2<br>10117 Berlin</p></div>
+  <div><strong>Kontakt</strong><p><a href="https://wa.me/4917639188235" target="_blank" rel="noopener">WhatsApp</a><br><a href="mailto:faster24eu@gmail.com">faster24eu@gmail.com</a><br>Adresse: Am Festungsgraben 2<br>10117 Berlin</p></div>
   <div><strong>Köln</strong><p><a href="index.html">Abschleppdienst Köln</a><br><a href="pannenhilfe-koeln.html">Pannenhilfe Köln</a><br><a href="abschleppen-bergung-koeln.html">Abschleppen &amp; Bergung Köln</a><br><a href="abschleppdienst-koeln-stadtteile.html">Stadtbezirke und Rheinbrücken</a><br><a href="pannenhilfe-koelner-autobahnring.html">Kölner Autobahnring</a><br><a href="pannenhilfe-a3-koeln.html">Panne auf der A3</a><br><a href="pannenhilfe-a4-koeln.html">Panne auf der A4</a><br><a href="pannenhilfe-a1-koeln.html">Panne auf der A1</a></p></div>
   <div><strong>Karlsruhe bis Offenburg</strong><p><a href="abschleppdienst-mittelbaden.html">Übersicht Mittelbaden</a><br><a href="abschleppdienst-karlsruhe.html">Karlsruhe</a><br><a href="abschleppdienst-baden-baden.html">Baden-Baden &amp; Rastatt</a><br><a href="abschleppdienst-achern.html">Achern &amp; Bühl</a><br><a href="abschleppdienst-offenburg.html">Offenburg &amp; Kehl</a><br><a href="abschleppdienst-a5.html">Panne auf der A5</a></p></div>
   <div><strong>Ratgeber &amp; Rechtliches</strong><p><a href="staedte.html">Alle Städte</a><br><a href="autobahnen.html">Autobahnen</a><br><a href="ratgeber.html">Alle Ratgeber</a><br><a href="kontakt.html">Kontakt</a><br><a href="impressum.html">Impressum</a><br><a href="datenschutz.html">Datenschutz</a><br><a href="#" onclick="return window.openCookieBanner &amp;&amp; window.openCookieBanner(event)">Cookie-Einstellungen</a></p></div>
@@ -31,7 +31,7 @@ EOT
 my $footer_en = <<'EOT';
 <footer class="site-footer"><div class="wrap foot-grid">
   <div><strong>Faster Abschleppdienst</strong><p>Towing and roadside assistance all over Germany, with a focus on Cologne and Karlsruhe to Offenburg. Personal service, reachable around the clock.</p></div>
-  <div><strong>Contact</strong><p><a href="https://wa.me/3233756737" target="_blank" rel="noopener">WhatsApp</a><br><a href="mailto:faster24eu@gmail.com">faster24eu@gmail.com</a><br>Address: Am Festungsgraben 2<br>10117 Berlin, Germany</p></div>
+  <div><strong>Contact</strong><p><a href="https://wa.me/4917639188235" target="_blank" rel="noopener">WhatsApp</a><br><a href="mailto:faster24eu@gmail.com">faster24eu@gmail.com</a><br>Address: Am Festungsgraben 2<br>10117 Berlin, Germany</p></div>
   <div><strong>Cologne</strong><p><a href="en-index.html">Towing Service Cologne</a><br><a href="en-pannenhilfe-koeln.html">Roadside Assistance Cologne</a><br><a href="en-abschleppen-bergung-koeln.html">Towing &amp; Recovery Cologne</a><br><a href="en-abschleppdienst-koeln-stadtteile.html">Districts &amp; Rhine Bridges</a><br><a href="en-pannenhilfe-koelner-autobahnring.html">Cologne Motorway Ring</a><br><a href="en-pannenhilfe-a3-koeln.html">Breakdown on the A3</a><br><a href="en-pannenhilfe-a4-koeln.html">Breakdown on the A4</a><br><a href="en-pannenhilfe-a1-koeln.html">Breakdown on the A1</a></p></div>
   <div><strong>Karlsruhe to Offenburg</strong><p><a href="en-abschleppdienst-mittelbaden.html">Central Baden Overview</a><br><a href="en-abschleppdienst-karlsruhe.html">Karlsruhe</a><br><a href="en-abschleppdienst-baden-baden.html">Baden-Baden &amp; Rastatt</a><br><a href="en-abschleppdienst-achern.html">Achern &amp; Bühl</a><br><a href="en-abschleppdienst-offenburg.html">Offenburg &amp; Kehl</a><br><a href="en-abschleppdienst-a5.html">Breakdown on the A5</a></p></div>
   <div><strong>Guides &amp; Legal</strong><p><a href="staedte.html">All Cities (German)</a><br><a href="bundeslaender.html">States (German)</a><br><a href="autobahnen.html">Motorways (German)</a><br><a href="ratgeber.html">All Guides (German)</a><br><a href="kontakt.html">Contact</a><br><a href="impressum.html">Legal Notice</a><br><a href="datenschutz.html">Privacy Policy</a><br><a href="#" onclick="return window.openCookieBanner &amp;&amp; window.openCookieBanner(event)">Cookie Settings</a></p></div>
@@ -146,7 +146,7 @@ while (my $l = <DATA>) {
 # extra page: Karlsruhe / Mittelbaden (body generated from the owner's copy by md2body.pl)
 if (open(my $mb,'<:raw',"$Bin/content/mittelbaden_body.html")) {
   local $/; my $b=<$mb>; close $mb;
-  my $wa2='https://wa.me/3233756737?text=Hallo%20Faster%2C%20ich%20brauche%20Hilfe%20mit%20meinem%20Fahrzeug.';
+  my $wa2='https://wa.me/4917639188235?text=Hallo%20Faster%2C%20ich%20brauche%20Hilfe%20mit%20meinem%20Fahrzeug.';
   $b =~ s/\@\@WA2\@\@/$wa2/g;
   push @order,'abschleppdienst-mittelbaden';
   $P{'abschleppdienst-mittelbaden'}={
@@ -520,7 +520,7 @@ for my $slug (@order) {
   my $p=$P{$slug}; my $body=$p->{body};
   my $path = path_for($slug); my $region = region_for($path);
   my $is_en = ($slug =~ /^en-/) ? 1 : 0;
-  my $wa = ($region eq 'koeln') ? $WA : 'https://wa.me/3233756737?text=Hallo%20Faster%2C%20ich%20brauche%20Hilfe%20mit%20meinem%20Fahrzeug.';
+  my $wa = ($region eq 'koeln') ? $WA : 'https://wa.me/4917639188235?text=Hallo%20Faster%2C%20ich%20brauche%20Hilfe%20mit%20meinem%20Fahrzeug.';
   $body =~ s/\@\@CTA\@\@/related_for($slug).cta_for($slug)/ge;
   $body =~ s/Wir nennen Ihnen den Preis, bevor jemand losfährt\./Wir besprechen Ihre Situation und sagen Ihnen, wie es weitergeht./ if $region eq 'koeln' && !$is_en;
   $body =~ s/\@\@WA\@\@/$wa/g;
@@ -704,7 +704,7 @@ __DATA__
 <p>Abdelkarim El Farkouch<br>Einzelunternehmen nach belgischem Recht, Handelsname „Faster Depannage / Takeldienst“<br>Am Festungsgraben 2<br>10117 Berlin</p>
 <p>Geschäftssitz: Boniverlei 172, 2650 Edegem, Belgien</p>
 <h2>Kontakt</h2>
-<p>WhatsApp: <a href="https://wa.me/3233756737" target="_blank" rel="noopener">Nachricht senden</a><br>E-Mail: <a href="mailto:faster24eu@gmail.com">faster24eu@gmail.com</a></p>
+<p>WhatsApp: <a href="https://wa.me/4917639188235" target="_blank" rel="noopener">Nachricht senden</a><br>E-Mail: <a href="mailto:faster24eu@gmail.com">faster24eu@gmail.com</a></p>
 <h2>Unternehmensregister</h2>
 <p>Eingetragen in der Zentralen Datenbank der Unternehmen Belgiens (KBO/BCE)<br>Unternehmensnummer: 1003.737.489</p>
 <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
@@ -714,7 +714,7 @@ __DATA__
 <section class="page-head"><div class="wrap narrow"><h1>Datenschutzerklärung</h1></div></section>
 <section class="section"><div class="wrap narrow copy">
 <h2>1. Verantwortlicher</h2>
-<p>Abdelkarim El Farkouch (Faster Depannage / Takeldienst), Am Festungsgraben 2, 10117 Berlin. E-Mail: <a href="mailto:faster24eu@gmail.com">faster24eu@gmail.com</a>, WhatsApp: <a href="https://wa.me/3233756737" target="_blank" rel="noopener">Nachricht senden</a>.</p>
+<p>Abdelkarim El Farkouch (Faster Depannage / Takeldienst), Am Festungsgraben 2, 10117 Berlin. E-Mail: <a href="mailto:faster24eu@gmail.com">faster24eu@gmail.com</a>, WhatsApp: <a href="https://wa.me/4917639188235" target="_blank" rel="noopener">Nachricht senden</a>.</p>
 <h2>2. Hosting</h2>
 <p>Diese Website wird über GitHub Pages bereitgestellt, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Seiten verarbeitet GitHub technisch notwendige Daten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Zugriffs sowie den verwendeten Browser, in Server-Logdateien. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer funktionsfähigen und sicheren Website). Dabei ist eine Übermittlung personenbezogener Daten in die USA nicht ausgeschlossen; GitHub, Inc. ist unter dem EU-US Data Privacy Framework zertifiziert, das ein angemessenes Datenschutzniveau vorsieht. Weitere Informationen finden Sie in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
 <h2>3. Kontaktformular</h2>
