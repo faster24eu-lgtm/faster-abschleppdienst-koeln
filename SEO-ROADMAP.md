@@ -496,3 +496,19 @@ Search Console 2026-11-22 to 2026-12-20: 101 pages with impressions, 7,808 impre
 - Re-check from ~2027-01-22.
 
 Next candidates: Falsch getankt (pos. 18), Automatik (649 impr., pos. 9.3, "automatik auto abschleppen mit seil" 15), Köln Kosten ("abschleppkosten köln" pos. 9), Rodenkirchen.
+
+## 2026-12-24 – Nightly run: Falsch getankt, Abschleppkosten Köln (Falschparken + VG-Urteil), Automatik, Ölspur, Umweltzone Köln
+Search Console 2026-11-24 to 2026-12-22: 103 pages with impressions, 7,925 impressions, 32 clicks. Edited in the HTML (build still out of sync, see cycle 44: **do not run `_build/build.pl`**); FAQ JSON-LD rebuilt; sitemap lastmod 2026-12-24 for the 11 touched pages.
+- **Falsch getankt** ("falsch getankt" pos. 17): new title/description/lead; overview table by mix-up (Benzin/Diesel/AdBlue/E10/Super Plus), symptoms, E10 without approval, AdBlue mix-up, what to tell us, 4 FAQs. No claim that partners pump tanks on site.
+- **Abschleppkosten Köln** ("auto abgeschleppt köln kosten" pos. 10, "abschleppkosten köln" pos. 9): the Falschparken section (`#falschparken`) now says how to find the car (Verkehrsdienst 0221 / 221-32000), who charges what, the VG Köln ruling of April 2026 (20 K 3976/24, 20 K 6851/24: two notices of 200,55 € and 305,88 € annulled, appeal admitted) and private car parks (BGH V ZR 192/22). 2 FAQs. Links from /koeln/, Innenstadt and the general Kosten guide.
+- **Automatik** (671 impr., pos. 9.1): the second, near-identical gearbox table replaced by "Wie weit darf man…", "Stange oder Seil" and "wenn der Motor nicht läuft" (all three from Search Console queries); 2 FAQs.
+- **Ölverlust/Ölspur** ("ölspur" pos. 11, "ölspur melden" 11): new title/H1; 112 vs. 110 table, duty of the person who caused it (§ 32 StVO), driving past an oil slick, 2 FAQs. **Errors fixed:** two FAQs contradicted each other on driving on with a leak; "nicht selbst abstreuen" contradicted a FAQ; unsourced "mindestens 400 Euro" removed; claim that our driver brings Ölbinder removed.
+- **Umweltzone Köln**: title/description no longer advertise "was wir nicht wissen"; districts, Diesel/Benziner table, federal exemptions (Anhang 3 der 35. BImSchV), breakdown without a sticker, 3 FAQs.
+- Sources: web search results only. Direct access to stadt-koeln.de, adac.de and others is blocked in this environment, so the city's phone number, the ruling and the Umweltzone districts come from search extracts of the official pages, not from the pages themselves.
+- **Keep current:** the ruling is not final. Check about monthly for an OVG NRW decision or a new NRW fee regulation, and whether the Plakette exemption for E-Kennzeichen is in force.
+- Checks: audit 0 new errors (only the 3 known owner TODOs), JSON-LD parses, links resolve, the 11 touched pages fit 375 px, one H1 each.
+- Owner questions still open: B8 (do the partners tow illegally parked cars?) and WhatsApp on the live pages (see 2026-12-22). New: "abschleppdienst köln ohne vorkasse" is at pos. 3. Which payment methods do the partners accept, and is payment on site possible? The site says nothing about it.
+- Repo note: repo still not in the scheduled task's sources; pushed through the owner's GitHub connector.
+- Re-check from ~2027-01-24.
+
+Next candidates: Handbremse (323 impr., pos. 9.5, 1 click: snippet), Transporter (422 impr., pos. 7.7, 2 clicks: snippet), Nach-Unfall (83 impr., pos. 27), Rodenkirchen only after judging the /koeln/pannenhilfe/ hub (~2027-01-20).
