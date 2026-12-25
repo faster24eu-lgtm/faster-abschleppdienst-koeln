@@ -512,3 +512,18 @@ Search Console 2026-11-24 to 2026-12-22: 103 pages with impressions, 7,925 impre
 - Re-check from ~2027-01-24.
 
 Next candidates: Handbremse (323 impr., pos. 9.5, 1 click: snippet), Transporter (422 impr., pos. 7.7, 2 clicks: snippet), Nach-Unfall (83 impr., pos. 27), Rodenkirchen only after judging the /koeln/pannenhilfe/ hub (~2027-01-20).
+
+## 2026-12-25 – Nightly run: Handbremse/Hinterrad blockiert, Transporter, Nach dem Unfall, Wer zahlt (Unfall + Panne), Führerschein-Fehler
+Search Console 2026-11-26 to 2026-12-24: 105 pages with impressions, 7,754 impressions, 32 clicks. Edited in the HTML (build still out of sync, see cycle 44: **do not run `_build/build.pl`**); FAQ JSON-LD rebuilt; sitemap lastmod 2026-12-25 for the 8 touched guides.
+- **Error fixed (Führerschein beim Abschleppen):** Transporter and Automatik said the person steering the towed vehicle must hold a licence. § 6 FeV only asks for the class of the *towing* vehicle, and the ADAC press text says the person steering the towed car needs none. Corrected on both, and stated the same way in the Abschleppseil FAQ. Closes the open licence question from backlog #5 (Abschleppen vs. Schleppen now worded with § 33 StVZO).
+- **Handbremse** (352 impr., pos. 9.3, 1 click): title/H1/description now name "Hinterrad blockiert"; symptom table at the top; section "Auto fährt nicht los, als wäre die Handbremse angezogen" (query at pos. 9) with a five-step check; "Handbremse zu locker"; 3 FAQs. New links from Warnleuchten and Bremsen versagen.
+- **Transporter** (396 impr., pos. 7.9, 2 clicks; "sprinter abschleppen" 9, "bus abschleppen" 13): new title/description; drive table by model (general knowledge of the model ranges, not checked against manufacturer pages); Kleinbus with passengers; Abschleppen vs. Schleppen; 1 FAQ.
+- **Nach dem Unfall** (80 impr., pos. 26.5; "unfall abschleppdienst" 40): title/H1 ask the decision question; damage table, what to say on the phone, police vs. own choice, where the car goes and how it gets home, 3 FAQs.
+- **Wer zahlt** (`/ratgeber/unfall-abschleppkosten/`, 32 impr., pos. 47.6): widened to Unfall *or Panne* because half the queries are about Schutzbrief and Panne; overview table, own-fault section, Panne section, 4 FAQs. No amounts. Insurance statements are worded as "in der Regel / meist".
+- Sources: web search extracts (ADAC press text, bussgeldkatalog.org, autobild.de, iww.de), not the pages themselves.
+- Checks: audit 0 new errors (only the 3 known owner TODOs), JSON-LD parses, links resolve, touched pages fit 375 px, one H1 each.
+- Owner questions still open: B8 (do the partners tow illegally parked cars?), WhatsApp on the live pages (see 2026-12-22), payment methods and payment on site.
+- Repo note: repo still not in the scheduled task's sources; pushed through the owner's GitHub connector.
+- Re-check from ~2027-01-25.
+
+Next candidates: Automatik-Notentriegelung (262 impr., pos. 6.1, 3 clicks: snippet), Starthilfe Hybrid/E-Auto (175 impr., pos. 7.9, 1 click), Auto springt nicht an (76 impr., pos. 55). From ~2027-01-15 judge the 18–20 December edits (Motor überhitzt, Kupplung, Wohnmobil, Pannenhilfe Köln) before touching those pages again.
