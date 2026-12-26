@@ -527,3 +527,20 @@ Search Console 2026-11-26 to 2026-12-24: 105 pages with impressions, 7,754 impre
 - Re-check from ~2027-01-25.
 
 Next candidates: Automatik-Notentriegelung (262 impr., pos. 6.1, 3 clicks: snippet), Starthilfe Hybrid/E-Auto (175 impr., pos. 7.9, 1 click), Auto springt nicht an (76 impr., pos. 55). From ~2027-01-15 judge the 18–20 December edits (Motor überhitzt, Kupplung, Wohnmobil, Pannenhilfe Köln) before touching those pages again.
+
+## 2026-12-26 – Nightly run: Nordbrücke Bonn, Rastatt/Ettlingen/Beuel expanded, Hybrid, Diesel bei Frost, Notentriegelung
+Search Console 2026-11-27 to 2026-12-25. Edited in the HTML (build still out of sync, see cycle 44: **do not run `_build/build.pl`**); FAQ JSON-LD rebuilt; sitemap lastmod 2026-12-26 for the 11 touched pages.
+- **Out of date, fixed (Nordbrücke):** the A565 Rhine bridge in Bonn has been fully closed since 3 June 2026, planned reopening end of 2028. Bonn-Beuel still listed it as a crossing and Bonn did not mention it. Both now have a section and a FAQ; A565 and Köln A59 updated.
+- **Errors fixed:** Rastatt placed the Mercedes plant in the north of the city, it is on the south-western edge (Mercedes environmental report 2026). Bonn told drivers without a hard shoulder to stay in the car and call us; now 112 first and behind the barrier, as in the Panne-Autobahn guide. Two WhatsApp leftovers ("dann schreiben") on Beuel and Bruchsal.
+- **Rastatt / Ettlingen / Bonn-Beuel** (30, 20 and 30 impr., own-name queries at pos. 8, about 420 words each): now about 640–710 words with their own topics (Werkparkplatz, Murgtal, Hochwasser Plittersdorf / Wattkopftunnel, Höhenstadtteile / Nordbrücke, Pützchens Markt), surrounding towns, cost section without a number, new titles and FAQs.
+- **Hybrid/E-Auto Starthilfe** (174 impr., pos. 7.8; "hybrid auto überbrücken", "kann man mit hybrid starthilfe geben"): new title/H1, steps, tables by hybrid type and by brand, not starting after a jump, why the 12 V battery drains, 3 FAQs.
+- **Starthilfe Diesel** (79 impr., pos. 6.0): versulzter Diesel (what helps, what does not), Winterdiesel dates (16 Nov to end of Feb, minus 20 °C), Vorglühen, 2 FAQs.
+- **Notentriegelung** (263 impr., pos. 6.0, 3 clicks): description names the brands, jump links, sections "ohne Zündung" and "Automatikauto schieben", 2 FAQs.
+- Sources: web search extracts only (bonn.de, Autobahn GmbH, ADAC, auto motor und sport, DAUB, Mercedes-Benz), direct access is blocked here. The brand table for Hybrid/E-Auto is secondary: check it against the manuals when possible.
+- **Keep current:** Nordbrücke status, about monthly (Bonn, Bonn-Beuel, A565, Köln A59).
+- Checks: audit 0 new errors (only the 3 known owner TODOs), similarity max 11.8 %, JSON-LD parses, links and anchors resolve, touched pages fit 375 px, one H1 each.
+- Owner questions still open: B8 (Falschparker), WhatsApp on the live pages (see 2026-12-22), payment methods and payment on site.
+- Repo note: repo still not in the scheduled task's sources; pushed through the owner's GitHub connector.
+- Re-check from ~2027-01-26.
+
+Next candidates: thin Karlsruhe pages with the same pattern (Bühl, Lahr, Bruchsal, each about 420 words), Köln-Deutz (443 words, pos. 8.2), Warnleuchten (130 impr., pos. 40), Tesla Abschleppmodus (52 impr., pos. 5.6, 0 clicks: snippet). From ~2027-01-15 judge the 18–20 December edits.
