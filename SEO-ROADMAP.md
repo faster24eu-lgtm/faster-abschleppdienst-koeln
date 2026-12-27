@@ -544,3 +544,19 @@ Search Console 2026-11-27 to 2026-12-25. Edited in the HTML (build still out of 
 - Re-check from ~2027-01-26.
 
 Next candidates: thin Karlsruhe pages with the same pattern (Bühl, Lahr, Bruchsal, each about 420 words), Köln-Deutz (443 words, pos. 8.2), Warnleuchten (130 impr., pos. 40), Tesla Abschleppmodus (52 impr., pos. 5.6, 0 clicks: snippet). From ~2027-01-15 judge the 18–20 December edits.
+
+## 2026-12-27 – Nightly run: Bruchsal, Bühl, Lahr, Köln-Deutz expanded, Tesla Abschleppmodus, Warnleuchten symbols
+Search Console 2026-11-28 to 2026-12-26. Edited in the HTML (build still out of sync, see cycle 44: **do not run `_build/build.pl`**); FAQ JSON-LD rebuilt; sitemap lastmod 2026-12-27 for the 6 touched pages.
+- **Bruchsal / Bühl / Lahr** (Bühl 8 impr., Lahr 2, Bruchsal none listed; about 420 words each): now about 700 words with their own topics (Raststätte Bruchsal Ost/West, Saalbach flood 2024 / L83 Bühlertal–Sand, Raststätte vs. Ausfahrt / Europa-Park, B415 Schönberg), A5 exit numbers, surrounding towns, cost section without a number, new titles and FAQs.
+- **Error fixed (Lahr):** the B415 was described as running through the Schuttertal to Biberach; it goes via Kuhbach, Reichenbach and the Schönberg.
+- **Köln-Deutz** (22 impr., pos. 7.9): Arena car parks P1–P4 (1,90 m clearance) with a table by defect, breakdown on a Rhine bridge, Messegäste, cost section; Zoobrücke was missing from the bridges FAQ. "In Deutz holen wir viele Autos" and a similar line on Lahr reworded (unsourced).
+- **Tesla Abschleppmodus** (50 impr., pos. 5.9, 0 clicks): title/description now show the menu path; table for "Modus geht nicht an", limits from the Model 3 manual (under 8 km/h, under 10 m), 2 FAQs.
+- **Warnleuchten** (130 impr., pos. 39.6): new table of yellow symbols, 2 FAQs, title/description on "Bedeutung der Symbole". The symbol table is partly general knowledge, not checked against manuals.
+- Sources: web search extracts only (stadt-koeln.de, koeln.de, europapark.de, Regierungspräsidium Karlsruhe, stau.info, Tesla manuals, ADAC, ERGO). The Tesla menu path comes from the English manual; the exact German menu label is not confirmed.
+- **Remove after 1 January 2027:** the "Silvester 2026" paragraph on /koeln/deutz/ (Deutzer Brücke closed towards Heumarkt from about 20:00).
+- Checks: audit 0 new errors (only the 3 known owner TODOs), JSON-LD parses, links resolve, touched pages fit 375 px, one H1 each.
+- Owner questions still open: B8 (Falschparker), WhatsApp on the live pages (see 2026-12-22), payment methods and payment on site.
+- Repo note: repo still not in the scheduled task's sources; pushed through the owner's GitHub connector.
+- Re-check from ~2027-01-27.
+
+Next candidates: remove the Silvester paragraph; Achern and Kehl (check length and facts like the other Mittelbaden pages), Köln-Kalk (31 impr., pos. 8.4), Abschleppdienst gründen (82 impr., pos. 5.9, 0 clicks: snippet), Motor geht aus (159 impr., pos. 26). From ~2027-01-15 judge the 18–20 December edits.
