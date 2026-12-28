@@ -560,3 +560,20 @@ Search Console 2026-11-28 to 2026-12-26. Edited in the HTML (build still out of 
 - Re-check from ~2027-01-27.
 
 Next candidates: remove the Silvester paragraph; Achern and Kehl (check length and facts like the other Mittelbaden pages), Köln-Kalk (31 impr., pos. 8.4), Abschleppdienst gründen (82 impr., pos. 5.9, 0 clicks: snippet), Motor geht aus (159 impr., pos. 26). From ~2027-01-15 judge the 18–20 December edits.
+
+## 2026-12-28 – Nightly run: Abschleppdienst gründen, E-Fahrzeug-Bergung, Karlsruhe Kosten, Achern, Köln-Kalk + Sperrung Kreuz Köln-Ost
+Search Console 2026-11-29 to 2026-12-27: 112 pages with impressions, 7,940 impressions, 35 clicks. Edited in the HTML (build still out of sync, see cycle 44: **do not run `_build/build.pl`**); FAQ JSON-LD rebuilt; sitemap lastmod 2026-12-28 for the 15 touched pages.
+- **Abschleppdienst gründen** (84 impr., pos. 5.9, 0 clicks; "abschleppdienst gründen voraussetzungen", "abschleppdienst selbstständig machen"): title/description on Voraussetzungen, overview table, order of steps, 2 FAQs. **Errors fixed:** the 3.5 t limit of the GüKG and of licence class B counts the trailer, which the page did not say although it recommends starting with a trailer; exemption now quoted as § 2 Abs. 1 Nr. 3 GüKG; new cross-border rules (licence and, since 1 July 2026, tachograph above 2.5 t). The related card "Welches Auto kaufen?" linked to the page itself.
+- **E-Auto abschleppen** (144 impr., pos. 71; "e-fahrzeug-bergung" 70 impr., "e-autobergung" 35): H1 names Bergung; table by situation, Quarantäne (December 2025 association guidance: only when the battery is possibly critical; 5 m from the 2022 paper), who may recover it (DGUV 209-093), 2 FAQs. No claim about our partners' qualification.
+- **Karlsruhe** (126 impr., pos. 11.5; "abschleppdienst karlsruhe kosten" 21 impr., pos. 6.9): title/description on Kosten, what the price depends on, city towing for illegal parking (319 €, FINN study April 2025, dated in the text), 2 FAQs. No new price of our own.
+- **Achern** (14 impr., pos. 11.6): Stadtteile, L87 up to the Ruhestein, Bahnübergang Achertalbahn, 2 FAQs, breadcrumb no longer says "& Bühl" (Bühl has its own page).
+- **Köln-Kalk** (31 impr., pos. 8.4): new title, Parkhaus Köln Arcaden (2,10 m), 2 FAQs, and the closed link A3 (from Frankfurt) → B55a at Kreuz Köln-Ost. The closure is also on Köln A3 and A4.
+- **Small fixes:** "ihr" → "Sie" in FAQs (Kehl, Karlsruhe hub, Brühl); photo request left over from WhatsApp removed (Offenburg); unsourced "schicken einen Partner, der auch … kennt" removed from Kalk, Chorweiler, Innenstadt, Mülheim and Nippes.
+- Sources: web search extracts only (IHK, Autobahn GmbH, Stadt Köln, VDA/ecomento/firmenauto, FINN), direct access is blocked here. The table for E-Auto situations is partly general knowledge. Achern: which Stadtteil lies where is general knowledge, worth a look by someone local.
+- **Remove or update after 1 March 2027:** the Kreuz Köln-Ost closure on /koeln/kalk/ (section + FAQ + description), /koeln/a3/ and /koeln/a4/. **After 1 January 2027:** the "Silvester 2026" paragraph on /koeln/deutz/ (still correct today, so left in).
+- Checks: audit 0 new errors (only the 3 known owner TODOs), JSON-LD parses, links resolve, the 8 pages with larger edits fit 375 px, one H1 each.
+- Owner questions still open: B8 (Falschparker), WhatsApp on the live pages (see 2026-12-22), payment methods and payment on site. New: do any partners have the Hochvolt training (DGUV 209-093, 1S)? If yes, the E-Auto page can say so.
+- Repo note: repo still not in the scheduled task's sources.
+- Re-check from ~2027-01-28.
+
+Next candidates: remove the Silvester paragraph; Offenburg (83 impr., pos. 33: overlapping sections, Kehl/Lahr now have their own pages); footer label "Achern & Bühl" site-wide; Köln-Porz (88 impr., pos. 29); A8 ("pannenhilfe a8" 62 impr., pos. 7.9, 0 clicks: snippet, check from ~2027-01-15). From ~2027-01-15 judge the 18–20 December edits.
