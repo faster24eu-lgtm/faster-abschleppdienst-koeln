@@ -577,3 +577,19 @@ Search Console 2026-11-29 to 2026-12-27: 112 pages with impressions, 7,940 impre
 - Re-check from ~2027-01-28.
 
 Next candidates: remove the Silvester paragraph; Offenburg (83 impr., pos. 33: overlapping sections, Kehl/Lahr now have their own pages); footer label "Achern & Bühl" site-wide; Köln-Porz (88 impr., pos. 29); A8 ("pannenhilfe a8" 62 impr., pos. 7.9, 0 clicks: snippet, check from ~2027-01-15). From ~2027-01-15 judge the 18–20 December edits.
+
+## 2026-12-29 – Nightly run: Offenburg, Baden-Baden, Köln-Porz, Motor geht aus, footer labels
+Search Console 2026-11-30 to 2026-12-28. Edited in the HTML (build still out of sync, see cycle 44: **do not run `_build/build.pl`**); FAQ JSON-LD rebuilt; sitemap lastmod 2026-12-29 for the 4 content pages.
+- **Offenburg** (88 impr., pos. 30.8): the page competed with the Kehl, Lahr and Bühl pages. Title/breadcrumb now only Offenburg; Kehl, Straßburg, Lahr and Rust shortened to links; new: Ortsteile that get mixed up (Offenburg-Bühl vs. Stadt Bühl, Weier vs. Zell-Weierbach), car park heights, B33, vineyard lanes, how to describe the location, 2 FAQs. "Grenzüberschreitend nach Kehl" was wrong (Kehl is in Germany), removed.
+- **Baden-Baden** (47 impr., pos. 15.7): title/H1/breadcrumb no longer claim Rastatt and Bühl, which have their own pages; new: garage heights (city parking brochure), Oostalbrücke replacement, location section, 2 FAQs. **Error fixed:** "bleiben Sie unser Ansprechpartner" (reversed meaning).
+- **Köln-Porz** (82 impr., pos. 29.4; own-name queries pos. 6–9): history section and repeated paragraphs removed; new: breakdown in the airport car parks (table by defect), Wahner Heide, Zündorf/Groov flooding, new title/description.
+- **Motor geht aus** (152 impr., pos. 24.8): new sections on Diesel ("diesel geht während der fahrt aus", pos. 11), engine on or off after stopping ("fahrzeug anhalten motor laufen lassen", pos. 12, with § 30 StVO) and Motorschaden signs; first steps now mention the brake booster reserve and the steering lock; 2 FAQs.
+- **Footer** on all pages: "Achern & Bühl", "Baden-Baden & Rastatt", "Offenburg & Kehl" are now "Achern", "Baden-Baden", "Offenburg".
+- Sources: web search extracts only (Parkopedia/ParkingList for Offenburg and the airport, Baden-Baden parking brochure, Regierungspräsidium Karlsruhe, koeln.de Pegel, bussgeldkatalog.org). The Motor-geht-aus additions are partly general technical knowledge.
+- **Keep current:** Oostalbrücke (public information planned for 2027). **After 1 January 2027:** remove the "Silvester 2026" paragraph on /koeln/deutz/ (still correct today). **After 1 March 2027:** Kreuz Köln-Ost closure (Kalk, A3, A4).
+- Checks: audit only the 3 known owner TODOs, similarity max 18.7 %, no broken internal links, JSON-LD parses, the 4 content pages fit 375 px, one H1 each.
+- Owner questions still open: B8 (Falschparker), payment methods and payment on site, Hochvolt training of partners, review of the landmarks on /koeln/porz/ (TODO in the page).
+- Repo note: repo still not in the scheduled task's sources (git push refused); pushed through the owner's GitHub connector.
+- Re-check from ~2027-01-29.
+
+Next candidates: remove the Silvester paragraph; Köln-Mülheim (109 impr., pos. 30.8), Notlauf (159 impr., pos. 27.5), A5 page (9 impr., pos. 18: check overlap with /autobahnen/a5-hessen-baden/). From ~2027-01-15 judge the 18–20 December edits (Motor überhitzt, Kupplung, Wohnmobil, Starthilfe, Motorrad, Pannenhilfe Köln) before touching those pages again.
