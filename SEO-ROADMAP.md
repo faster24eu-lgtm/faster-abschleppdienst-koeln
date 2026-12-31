@@ -10,6 +10,8 @@ Persistent working memory for the SEO project. Update after every work cycle. Ne
 - Whole site is in **preview mode**: `noindex, nofollow` on every page and `robots.txt` = `Disallow: /`.
 - **Status 2026-12-18 (supersedes the preview line above and the B5/B2 rows):** the site is live on `abschleppdienst-faster.de`, `robots.txt` allows crawling, pages are indexed (Search Console property `sc-domain:abschleppdienst-faster.de`). Contact is **calls only** on +49 176 39188235 since 2026-12-15 (no WhatsApp; `scripts/audit.pl` enforces this). Home and several Köln pages carry "oft ab 125 €" (owner-approved 2026-10-29), so the "no prices for Köln" rule above no longer matches the live site; do not add new prices beyond what is already there.
 
+- **Do not run `perl _build/build.pl`:** the live HTML is edited directly and the builder is out of sync (see cycle 44). It overwrites months of edits.
+
 ## 1. Blockers that need the owner (do not work around)
 | # | Item | Why it matters |
 |---|------|----------------|
@@ -609,3 +611,21 @@ Search Console 2026-12-01 to 2026-12-29. Edited in the HTML (build still out of 
 - Re-check from ~2027-01-30.
 
 Next candidates: remove the Silvester paragraph (from 1 January); Ölspur ("ölspur beseitigen" 14 impr., pos. 55); Köln-Ehrenfeld ("abschleppdienst köln ehrenfeld" pos. 3.9, 8 impr., 0 clicks: snippet); /staedte/leverkusen/ (bridge status). From ~2027-01-15 judge the 18–20 December edits before touching those pages again.
+
+## 2026-12-31 – Nightly run: Ehrenfeld, Leverkusen, Rodenkirchen, Innenstadt, Ölspur, A4 roadworks
+Search Console 2026-12-02 to 2026-12-30: 113 pages with impressions, 8,156 impressions, 32 clicks. Edited in the HTML (**do not run `_build/build.pl`**; a warning is now in `_build/README.md` and section 0); FAQ JSON-LD rebuilt; sitemap lastmod 2026-12-31 for the 7 touched pages.
+- **Köln-Ehrenfeld** (70 impr., pos. 21.5; "abschleppdienst köln ehrenfeld" pos. 3.9, 8 impr., 0 clicks): new title/description, one-way rule on Venloer Straße (tow truck only comes from the Gürtel), Piusstraße reversed since October 2026, garage heights, breakdown next to the tram tracks, cost section, 5 FAQs. History filler and "Partner, der Ehrenfeld kennt" (unsourced) removed.
+- **Leverkusen** (1 query impression): rewritten. Table of the 13 Stadtteile, exits on A1/A3/A59, status of the new Rhine bridge, garage heights, cost section, link to Köln-Mülheim and Chorweiler.
+- **Köln-Rodenkirchen** (30 impr., pos. 43): A4 bridge roadworks, flooding on the Rhine bank, location in the Weißer Bogen, cost section, 5 FAQs.
+- **Köln-Innenstadt** (63 impr., pos. 47): garage table from the city's list, breakdown on the Ringe, cost section; Deutz shortened to a link because it has its own page. Removed the Gürzenich (1,80 m) and Wolfsstraße heights: sources conflict or could not be confirmed.
+- **Ölspur** (289 impr., pos. 13.4; "ölspur beseitigen" 16 impr., pos. 55): new section on who removes it and how, table on doing it yourself, costs (BGH 2011, two amounts from court cases, 10 to 60 € fine), 2 more FAQs. The FAQ on the duty to report now states what § 32 StVO really demands.
+- **Köln A4:** roadworks on the Rodenkirchener Brücke and at night between Poll and Heumar; "Ihre Nachricht" (WhatsApp leftover) is now "Ihren Anruf".
+- **Köln-Deutz:** Silvester 2026 paragraph removed.
+- Sources: web search extracts only (Stadt Köln, Autobahn GmbH, porz-online.de, t-online, Q-Park, ParkingList, LTO, ERGO, bussgeldkatalog.org, Wikivoyage); direct access is blocked here. Neptunplatz, Luminaden and Kantstraße heights come from a parking portal. The tram, garage and narrow-street advice is general knowledge.
+- **Remove or update:** after 13 January 2027 the Westring paragraph (Leverkusen); after 18 January the A4 roadworks (Rodenkirchen section, FAQ and description; Köln A4); end of January the Hans-Böckler-Platz sentence (Ehrenfeld); after 1 March the Kreuz Köln-Ost closure (Kalk, A3, A4); after 16 March the "Baustelle südlich von Offenburg" section (/karlsruhe/a5/). **Keep current:** Piusstraße (trial for one year, until about October 2027), Mülheimer Brücke, Nordbrücke Bonn, Leverkusener Brücke (summer 2028).
+- Checks: audit only the 3 known owner TODOs, similarity max 16.0 % (Leverkusen/Ratingen), JSON-LD parses, no broken internal links on the 7 pages, all fit 375 px, one H1 each.
+- Owner questions still open: B8 (Falschparker), payment methods and payment on site, Hochvolt training of partners, weight of the partners' tow trucks (Mülheimer Brücke), landmarks on /koeln/porz/.
+- Repo note: repo still not in the scheduled task's sources (git push refused), so this run was published through the owner's GitHub connector.
+- Re-check from ~2027-01-31.
+
+Next candidates: the dated removals above; Köln-Lindenthal (38 impr., pos. 54); Köln-Chorweiler (9 impr., pos. 18.6); Pulheim and Frechen (18 and 12 impr., pos. 32–34). From ~2027-01-15 judge the 18–20 December edits (Motor überhitzt, Kupplung, Wohnmobil, Starthilfe, Motorrad, A8) before touching those pages again.
