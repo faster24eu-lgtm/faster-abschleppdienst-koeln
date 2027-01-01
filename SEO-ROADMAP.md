@@ -629,3 +629,22 @@ Search Console 2026-12-02 to 2026-12-30: 113 pages with impressions, 8,156 impre
 - Re-check from ~2027-01-31.
 
 Next candidates: the dated removals above; Köln-Lindenthal (38 impr., pos. 54); Köln-Chorweiler (9 impr., pos. 18.6); Pulheim and Frechen (18 and 12 impr., pos. 32–34). From ~2027-01-15 judge the 18–20 December edits (Motor überhitzt, Kupplung, Wohnmobil, Starthilfe, Motorrad, A8) before touching those pages again.
+
+## 2027-01-01 – Nightly run: Pulheim, Frechen, Chorweiler, Lindenthal, year change
+Search Console 2026-12-03 to 2026-12-31: 115 pages with impressions, 8,250 impressions, 32 clicks. Edited in the HTML (**do not run `_build/build.pl`**); FAQ JSON-LD rebuilt; sitemap lastmod 2027-01-01 for the 11 touched pages.
+- **Pulheim** (19 impr., pos. 30.6) and **Frechen** (14 impr., pos. 33.2): rewritten, new titles/descriptions, tables by Ortsteil, A1/A4 exits, cost section, 5 FAQs each. **Errors fixed:** Stommelerbusch was described as a forest (it is an Ortsteil with about 900 people); Frechen named an A4 exit "Frechen" (it is Frechen-Nord, 9b, a partial junction) and put Buschbell in the east (unsourced).
+- **Köln-Chorweiler** (12 impr., pos. 14.9): housing estate and S-Bahn filler removed; B9 closure in Worringen, table by location, cost section, 5 FAQs.
+- **Köln-Lindenthal** (39 impr., pos. 54): closure of Gleueler Straße, Rhein-Center height, history filler removed.
+- **Kerpen, Dormagen:** closures of the L361 and the B9; Kerpen also has a cost section.
+- **Abschleppdienst Kosten** (444 impr., pos. 30.9; "abschleppkosten tabelle" 13 impr., pos. 20): year removed from the title, which now names the table. The values are still the 2026 overviews and are labelled as such.
+- **Kehl/Straßburg, error fixed:** the page said the Crit'Air 3 transition ends with 2026. The ban was announced as postponed to 1 January 2028; publication of the decision is not confirmed and the page says so.
+- **Umweltzone Köln:** cars with E-Kennzeichen no longer need the green badge since 1 October 2026 (table, exemption list, FAQ).
+- **WhatsApp leftovers:** "Ihre Nachricht" is now "Ihren Anruf" on the home page and /autowrack-verkaufen/.
+- Sources: web search extracts only (Stadt Köln, Straßen.NRW, Radio Erft, Rheinische Anzeigenblätter, VRS, Antenne Pulheim, Stadt Pulheim, strasbourg.eu, Kfz-Innungen, Wikivoyage); direct access is blocked here. The Rhein-Center height comes from a parking portal. Positions of Bachem, Esch, Pesch and Auweiler and the breakdown advice are general knowledge.
+- **Remove or update:** mid-January, confirm the start and detour of the L361 closure (Frechen, Kerpen; about 4 months); after 12 February the Donatusstraße sentence and FAQ (Pulheim); end of February, check the B9 in Worringen (Chorweiler, Dormagen; sources say 26 February or about early April); after 1 March the Luxemburger Straße sentence and mid-April the Gleueler Straße section (Lindenthal); summer 2027 Bonnstraße (Pulheim). Earlier list still open: 13 January Westring (Leverkusen); 18 January A4 roadworks (Rodenkirchen, Köln A4); end of January Hans-Böckler-Platz (Ehrenfeld); 1 March Kreuz Köln-Ost (Kalk, A3, A4); 16 March "Baustelle südlich von Offenburg" (/karlsruhe/a5/).
+- Checks: audit only the 3 known owner TODOs, similarity max 16.0 %, JSON-LD parses, no broken internal links, 10 of the 11 pages checked at 375 px (not /autowrack-verkaufen/, two words changed), one H1 each.
+- Owner questions still open: B8 (Falschparker), payment methods and payment on site, Hochvolt training of partners, weight of the partners' tow trucks (Mülheimer Brücke), landmarks on /koeln/porz/. New: /autowrack-verkaufen/ says "oft innerhalb von 1 Stunde"; please confirm that this is true.
+- Repo note: repo still not in the scheduled task's sources (git push refused), so this run was published through the owner's GitHub connector.
+- Re-check from ~2027-02-01.
+
+Next candidates: the dated items above; Hürth, Brühl, Wesseling and Neuss (all under 460 words, same old template); Kerpen's remaining sections. From ~2027-01-15 judge the 18–20 December edits (Motor überhitzt, Kupplung, Wohnmobil, Starthilfe, Motorrad, A8) before touching those pages again.
