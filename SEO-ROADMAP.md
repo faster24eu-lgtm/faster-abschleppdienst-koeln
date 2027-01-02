@@ -648,3 +648,9 @@ Search Console 2026-12-03 to 2026-12-31: 115 pages with impressions, 8,250 impre
 - Re-check from ~2027-02-01.
 
 Next candidates: the dated items above; Hürth, Brühl, Wesseling and Neuss (all under 460 words, same old template); Kerpen's remaining sections. From ~2027-01-15 judge the 18–20 December edits (Motor überhitzt, Kupplung, Wohnmobil, Starthilfe, Motorrad, A8) before touching those pages again.
+
+## 2027-01-02 (night, separate session): call prompts on the ten most-read guides
+Guides earn most of the clicks, but every guide showed the same generic call box. Only these prompts changed; no other text, titles or city pages were touched.
+- Top call box: problem-specific heading and sentence on handbremse-loest-sich-nicht, oelverlust-oelspur, tiefgarage-parkhaus-liegengeblieben, kupplung-defekt, notlauf-auto, motor-geht-aus, abschleppdienst-kosten.
+- One `.note` with a tel link halfway down on those seven plus automatik-abschleppen, automatik-notentriegelung, transporter-abschleppen (these three have no top box).
+- Keep these when editing the guides. Compare calls and clicks from ~2027-02-01.
